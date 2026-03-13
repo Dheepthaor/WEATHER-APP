@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="default">
+
+  <div class="weather-glass">
+    <div class="top">
+      <span id="cityName">--</span>
+      <span id="time">--:--</span>
+    </div>
+
+    <div class="main">
+      <img id="weatherIcon" />
+      <div class="info">
+        <p id="description">---</p>
+        <h1 id="temperature">--°C</h1>
+      </div>
+    </div>
+
+    <div class="meta">
+      <span id="humidity">💧 --%</span>
+      <span id="wind">🌬️ -- km/h</span>
+    </div>
+
+    <div class="search">
+      <input id="cityInput" placeholder="Enter city" />
+      <button id="searchBtn">Search</button>
+      <button id="unitToggle">°C / °F</button>
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="error" class="hidden"></div>
+
+    <!-- Hourly UI (visual only) -->
+    <div class="hours">
+      <div class="hour active">10AM<br>19°</div>
+      <div class="hour">11AM<br>24°</div>
+      <div class="hour">12PM<br>25°</div>
+      <div class="hour">1PM<br>26°</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
